@@ -1,0 +1,15 @@
+# Результаты компиляции
+out/
+*.class
+
+# IDE (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# ОС
+Thumbs.db
+.DS_Store
