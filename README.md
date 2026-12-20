@@ -39,6 +39,14 @@ scripts\clean.cmd
 
 Скрипты используют кодовую страницу UTF-8 (`chcp 65001`), чтобы русский текст в консоли отображался корректно.
 
+> **Готовый JAR без установки JDK.** Если установлена только Java 8 (JRE) без компилятора, скачайте сборку из [раздела Releases](https://github.com/zahar1989/java-practice-modules/releases/latest) и запустите:
+>
+> ```bat
+> java -jar java-practice-modules-1.0.0.jar
+> ```
+>
+> Откроется то же интерактивное меню `Main`. JAR собран с `--release 8` и работает на JRE 8 и новее.
+
 <details>
 <summary>Как собрать и запустить вручную (без скриптов)</summary>
 
